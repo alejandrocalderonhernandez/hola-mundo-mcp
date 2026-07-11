@@ -1,1 +1,1 @@
-# hola-mundo-mcp
+Primer repo vía MCP
